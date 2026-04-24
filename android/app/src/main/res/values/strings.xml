@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Business Tycoon</string>
+    <string name="title_activity_main">Business Tycoon</string>
+    <string name="package_name">com.mvideovlad.businesstycoon</string>
+    <string name="custom_url_scheme">com.mvideovlad.businesstycoon</string>
+</resources>
