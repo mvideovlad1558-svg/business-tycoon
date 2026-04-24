@@ -1,0 +1,50 @@
+# deps
+node_modules
+package-lock.json.bak
+
+# build
+dist
+dist-ssr
+*.local
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# env
+.env
+.env.*
+!.env.example
+
+# capacitor / android
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/release/
+android/app/debug/
+android/app/src/main/assets/public/
+android/app/src/main/res/raw/capacitor.config.json
+android/.idea/
+android/captures/
+android/app/release.keystore
+*.keystore
+!debug.keystore
+
+# capacitor sync output (regenerated)
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
